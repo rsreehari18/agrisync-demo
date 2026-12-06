@@ -1,0 +1,7 @@
+__pycache__/
+*.xls
+*.xlsx
+*.xlsm
+*.zip
+.env
+.streamlit/secrets.toml
